@@ -21,7 +21,7 @@ gem "nokogiri", "~> 1.18"
 gem "loofah", "~> 2.24"
 
 # Safe CommonMark/GFM Markdown rendering (raw HTML disabled by default)
-gem "commonmarker", "~> 2.3"
+gem "commonmarker", "~> 3.0"
 
 # Rate limiting & abuse protection
 gem "rack-attack", "~> 6.7"
